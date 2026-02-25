@@ -20,7 +20,7 @@
 
 ```bash
 # Клонировать репозиторий
-git clone https://github.com/YOUR_USERNAME/traffic-light-lamp-lab.git
+git clone https://github.com/boburmirzaqulov/traffic-light-lamp-lab.git
 cd traffic-light-lamp-lab
 
 # Установить зависимости
